@@ -10,4 +10,4 @@ When you run in read mode it:
 
 1. loops thru every room in cache, sorts by most recent, displays messages
 2. to responde, just edit a say file in the right cache/room directory.
-
+3. then sync again
