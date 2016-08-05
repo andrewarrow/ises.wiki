@@ -1,5 +1,7 @@
 **It's So Easy Slack**
 
+https://streamable.com/caag
+
 When you run in sync mode it:
 
 1. loops thru all your rooms and writes last 10 messages to the `cache` directory.
